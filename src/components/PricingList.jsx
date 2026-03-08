@@ -32,7 +32,7 @@ const PricingList = () => {
             href={item.price ? '/pricing' : 'mailto:info@gmail.com'}
             white={!!item.price}
           >
-            {item.price ? 'Get Started' : 'Contact us'}
+            {item.price ? 'Начать' : 'Связаться с нами'}
           </Button>
 
           <ul>

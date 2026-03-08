@@ -39,17 +39,17 @@ import {
 export const navigation = [
   {
     id: "0",
-    title: "Features",
+    title: "Возможности",
     url: "#features",
   },
   {
     id: "1",
-    title: "Pricing",
+    title: "Тарифы",
     url: "#pricing",
   },
   {
     id: "2",
-    title: "How to use",
+    title: "Как пользоваться",
     url: "#how-to-use",
   },
   {
@@ -59,13 +59,13 @@ export const navigation = [
   },
   {
     id: "4",
-    title: "New account",
+    title: "Новый аккаунт",
     url: "#signup",
     onlyMobile: true,
   },
   {
     id: "5",
-    title: "Sign in",
+    title: "Войти",
     url: "#login",
     onlyMobile: true,
   },
@@ -78,9 +78,9 @@ export const notificationImages = [notification4, notification3, notification2];
 export const companyLogos = [yourlogo, yourlogo, yourlogo, yourlogo, yourlogo];
 
 export const brainwaveServices = [
-  "Photo generating",
-  "Photo enhance",
-  "Seamless Integration",
+  "Генерация изображений",
+  "Улучшение фото",
+  "Бесшовная интеграция",
 ];
 
 export const brainwaveServicesIcons = [
@@ -94,8 +94,8 @@ export const brainwaveServicesIcons = [
 export const roadmap = [
   {
     id: "0",
-    title: "Voice recognition",
-    text: "Enable the chatbot to understand and respond to voice commands, making it easier for users to interact with the app hands-free.",
+    title: "Распознавание голоса",
+    text: "Включите чатботу возможность понимать и отвечать на голосовые команды, что облегчит пользователям взаимодействие с приложением без помощи рук.",
     date: "May 2023",
     status: "done",
     imageUrl: roadmap1,
@@ -103,24 +103,24 @@ export const roadmap = [
   },
   {
     id: "1",
-    title: "Gamification",
-    text: "Add game-like elements, such as badges or leaderboards, to incentivize users to engage with the chatbot more frequently.",
+    title: "Геймификация",
+    text: "Добавьте игровые элементы, такие как значки или таблицы лидеров, чтобы стимулировать пользователей чаще взаимодействовать с чатботом.",
     date: "May 2023",
     status: "progress",
     imageUrl: roadmap2,
   },
   {
     id: "2",
-    title: "Chatbot customization",
-    text: "Allow users to customize the chatbot's appearance and behavior, making it more engaging and fun to interact with.",
+    title: "Настройка чатбота",
+    text: "Позвольте пользователям настраивать внешний вид и поведение чатбота, делая его более увлекательным и интересным для взаимодействия.",
     date: "May 2023",
     status: "done",
     imageUrl: roadmap3,
   },
   {
     id: "3",
-    title: "Integration with APIs",
-    text: "Allow the chatbot to access external data sources, such as weather APIs or news APIs, to provide more relevant recommendations.",
+    title: "Интеграция с API",
+    text: "Позвольте чатботу получать доступ к внешним источникам данных, таким как погодные API или новостные API, для предоставления более релевантных рекомендаций.",
     date: "May 2023",
     status: "progress",
     imageUrl: roadmap4,
@@ -128,21 +128,21 @@ export const roadmap = [
 ];
 
 export const collabText =
-  "With smart automation and top-notch security, it's the perfect solution for teams looking to work smarter.";
+  "С умной автоматизацией и первоклассной безопасностью — идеальное решение для команд, стремящихся работать эффективнее.";
 
 export const collabContent = [
   {
     id: "0",
-    title: "Seamless Integration",
+    title: "Бесшовная интеграция",
     text: collabText,
   },
   {
     id: "1",
-    title: "Smart Automation",
+    title: "Умная автоматизация",
   },
   {
     id: "2",
-    title: "Top-notch Security",
+    title: "Первоклассная безопасность",
   },
 ];
 
@@ -208,35 +208,35 @@ export const collabApps = [
 export const pricing = [
   {
     id: "0",
-    title: "Basic",
-    description: "AI chatbot, personalized recommendations",
+    title: "Базовый",
+    description: "AI-чатбот, персонализированные рекомендации",
     price: "0",
     features: [
-      "An AI chatbot that can understand your queries",
-      "Personalized recommendations based on your preferences",
-      "Ability to explore the app and its features without any cost",
+      "AI-чатбот, который понимает ваши запросы",
+      "Персонализированные рекомендации на основе ваших предпочтений",
+      "Возможность изучить приложение и его функции без каких-либо затрат",
     ],
   },
   {
     id: "1",
-    title: "Premium",
-    description: "Advanced AI chatbot, priority support, analytics dashboard",
+    title: "Премиум",
+    description: "Расширенный AI-чатбот, приоритетная поддержка, аналитическая панель",
     price: "9.99",
     features: [
-      "An advanced AI chatbot that can understand complex queries",
-      "An analytics dashboard to track your conversations",
-      "Priority support to solve issues quickly",
+      "Расширенный AI-чатбот, понимающий сложные запросы",
+      "Аналитическая панель для отслеживания ваших диалогов",
+      "Приоритетная поддержка для быстрого решения вопросов",
     ],
   },
   {
     id: "2",
-    title: "Enterprise",
-    description: "Custom AI chatbot, advanced analytics, dedicated account",
+    title: "Корпоративный",
+    description: "Индивидуальный AI-чатбот, расширенная аналитика, выделенный аккаунт",
     price: null,
     features: [
-      "An AI chatbot that can understand your queries",
-      "Personalized recommendations based on your preferences",
-      "Ability to explore the app and its features without any cost",
+      "AI-чатбот, который понимает ваши запросы",
+      "Персонализированные рекомендации на основе ваших предпочтений",
+      "Возможность изучить приложение и его функции без каких-либо затрат",
     ],
   },
 ];
@@ -244,16 +244,16 @@ export const pricing = [
 export const benefits = [
   {
     id: "0",
-    title: "Ask anything",
-    text: "Lets users quickly find answers to their questions without having to search through multiple sources.",
+    title: "Задавайте любые вопросы",
+    text: "Позволяет пользователям быстро находить ответы на свои вопросы, не тратя время на поиск в нескольких источниках.",
     backgroundUrl: "./src/assets/benefits/card-1.svg",
     iconUrl: benefitIcon1,
     imageUrl: benefitImage2,
   },
   {
     id: "1",
-    title: "Improve everyday",
-    text: "The app uses natural language processing to understand user queries and provide accurate and relevant responses.",
+    title: "Улучшайте каждый день",
+    text: "Приложение использует обработку естественного языка для понимания запросов пользователей и предоставления точных и релевантных ответов.",
     backgroundUrl: "./src/assets/benefits/card-2.svg",
     iconUrl: benefitIcon2,
     imageUrl: benefitImage2,
@@ -261,16 +261,16 @@ export const benefits = [
   },
   {
     id: "2",
-    title: "Connect everywhere",
-    text: "Connect with the AI chatbot from anywhere, on any device, making it more accessible and convenient.",
+    title: "Подключайтесь отовсюду",
+    text: "Подключайтесь к AI-чатботу из любого места, с любого устройства, делая его более доступным и удобным.",
     backgroundUrl: "./src/assets/benefits/card-3.svg",
     iconUrl: benefitIcon3,
     imageUrl: benefitImage2,
   },
   {
     id: "3",
-    title: "Fast responding",
-    text: "Lets users quickly find answers to their questions without having to search through multiple sources.",
+    title: "Быстрый отклик",
+    text: "Позволяет пользователям быстро находить ответы на свои вопросы, не тратя время на поиск в нескольких источниках.",
     backgroundUrl: "./src/assets/benefits/card-4.svg",
     iconUrl: benefitIcon4,
     imageUrl: benefitImage2,
@@ -278,16 +278,16 @@ export const benefits = [
   },
   {
     id: "4",
-    title: "Ask anything",
-    text: "Lets users quickly find answers to their questions without having to search through multiple sources.",
+    title: "Задавайте любые вопросы",
+    text: "Позволяет пользователям быстро находить ответы на свои вопросы, не тратя время на поиск в нескольких источниках.",
     backgroundUrl: "./src/assets/benefits/card-5.svg",
     iconUrl: benefitIcon1,
     imageUrl: benefitImage2,
   },
   {
     id: "5",
-    title: "Improve everyday",
-    text: "The app uses natural language processing to understand user queries and provide accurate and relevant responses.",
+    title: "Улучшайте каждый день",
+    text: "Приложение использует обработку естественного языка для понимания запросов пользователей и предоставления точных и релевантных ответов.",
     backgroundUrl: "./src/assets/benefits/card-6.svg",
     iconUrl: benefitIcon2,
     imageUrl: benefitImage2,

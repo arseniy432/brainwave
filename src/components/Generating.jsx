@@ -7,7 +7,7 @@ const Generating = ({className}) => {
         className='w-5 h-5 mr-4'
         src={loading}
         alt='loading'/>
-        AI is generating
+        AI генерирует
     </div>
   )
 }

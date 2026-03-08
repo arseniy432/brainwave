@@ -28,8 +28,8 @@ const Pricing = () => {
         </div>
 
         <Heading 
-          tag='Get started with Brainwave'
-          title='Pay onse, use forever'
+          tag='Начните с Brainwave'
+          title='Оплатите раз, пользуйтесь навсегда'
         />
 
         <div className="relative">

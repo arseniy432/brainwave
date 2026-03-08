@@ -34,7 +34,7 @@ const Notification = ({className, title}) => {
           </ul>
 
           <div className="bodu-2 text-n-13">
-            1m ago
+            1 минуту назад
           </div>
         </div>
       </div>
